@@ -1,0 +1,14 @@
+import os
+
+DATABASE_URL = os.getenv("DATABASE_URL", "")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "gemini-embedding-001")
+EMBEDDING_DIM = 768  # must match vector(768) in db.py
+
+MAX_FILE_BYTES = 10 * 1024 * 1024
+MAX_UPLOAD_BYTES = 25 * 1024 * 1024
+MAX_FILES_PER_UPLOAD = 30
+MAX_DOCS_PER_WORKSPACE = 60
+MAX_CHUNKS_PER_DOC = 150
+EVIDENCE_LIMIT = 8
